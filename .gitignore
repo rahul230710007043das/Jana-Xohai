@@ -1,0 +1,33 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node and Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+
+# Local application database
+backend/data/*.sqlite
+backend/data/*.db

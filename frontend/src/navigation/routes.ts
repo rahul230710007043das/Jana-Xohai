@@ -1,0 +1,21 @@
+export type Route =
+  | "Splash"
+  | "Login"
+  | "Otp"
+  | "Setup"
+  | "Home"
+  | "Report"
+  | "Nearby"
+  | "Review"
+  | "Success"
+  | "Complaints"
+  | "Tracking"
+  | "Alerts"
+  | "Profile"
+  | "Feedback"
+  | "AdminLogin"
+  | "Dashboard"
+  | "Management"
+  | "Detail"
+  | "Directory";
+export type Navigate = (route: Route) => void;
